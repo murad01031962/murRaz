@@ -12,7 +12,7 @@ namespace WWW_home
 {
     public partial class MF : Form
     {
-        static public string Ver = "[2026.11.30]"; //Номер версии
+        static public string Ver = "[2026.12.04]"; //Номер версии
         ////////////////////////////////Покрасить вкладки TabControl////////////////////////////////
         private readonly Dictionary<TabPage, Color> TabColors = new Dictionary<TabPage, Color>();
 
@@ -27,6 +27,7 @@ namespace WWW_home
             TabColors.Add(tabControl1.TabPages[1], Color.Aqua);
             TabColors.Add(tabControl1.TabPages[2], Color.Aqua);
             TabColors.Add(tabControl1.TabPages[3], Color.Aqua);
+            TabColors.Add(tabControl1.TabPages[4], Color.Aqua);
             this.tabControl1.DrawMode = TabDrawMode.OwnerDrawFixed;
             this.tabControl1.DrawItem += new System.Windows.Forms.DrawItemEventHandler(this.TabControl1_DrawItem);
             this.tabControl4.DrawMode = TabDrawMode.OwnerDrawFixed;
@@ -143,11 +144,18 @@ namespace WWW_home
             linkLabelMTSLC.Links[0].LinkData = "https://login.mts.ru/amserver/UI/Login?service=newlk&goto=https://lk.mts.ru/";
             this.toolTip1.SetToolTip(this.linkLabelMTSLC, linkLabelMTSLC.Links[0].LinkData.ToString());
 
+            linkLabelRAZR.Links[0].LinkData = "https://github.com";
+            this.toolTip1.SetToolTip(this.linkLabelRAZR, linkLabelRAZR.Links[0].LinkData.ToString());
+            //SOFTWELLRepositoryOld.Links[0].LinkData = "https://stash.softwell.ru/projects/";
+            //this.toolTip1.SetToolTip(this.SOFTWELLRepositoryOld, SOFTWELLRepositoryOld.Links[0].LinkData.ToString());
+
 
             SoftWellZADAHI.Links[0].LinkData = "https://jira.softwell.ru/secure/Dashboard.jspa";
             this.toolTip1.SetToolTip(this.SoftWellZADAHI, SoftWellZADAHI.Links[0].LinkData.ToString());
             SOFTWELLRepositoryOld.Links[0].LinkData = "https://stash.softwell.ru/projects/";
             this.toolTip1.SetToolTip(this.SOFTWELLRepositoryOld, SOFTWELLRepositoryOld.Links[0].LinkData.ToString());
+            
+            
             SoftWellZADAHIDoronin.Links[0].LinkData = "https://stash.softwell.ru/projects";
                 //"https://confluence.softwell.ru/pages/viewpage.action?pageId=98959381";
             this.toolTip1.SetToolTip(this.SoftWellZADAHIDoronin, SoftWellZADAHIDoronin.Links[0].LinkData.ToString());
@@ -303,6 +311,9 @@ namespace WWW_home
                     break;
                 case 4:
                     colorSolidBrush = Color.BlueViolet;
+                    break;
+                case 5:
+                    colorSolidBrush = Color.YellowGreen;
                     break;
             }
             using (SolidBrush b = new SolidBrush(bSelected ? colorSolidBrush : SystemColors.Control))
@@ -570,6 +581,7 @@ namespace WWW_home
                 textBoxSoftWellZADAHIPassword.PasswordChar = '*';
         }
 
+
         private void button11_Click(object sender, EventArgs e)
         {
             Clipboard.SetText(textBoxGitHUBLogin.Text);
@@ -631,6 +643,24 @@ namespace WWW_home
             else
                 textBoxPasswordTBank.PasswordChar = '*';
 
+        }
+
+        private void checkBoxRAZR_CheckedChanged(object sender, EventArgs e)
+        {
+            if (checkBoxRAZR.Checked)
+                textBoxRAZRPassword.PasswordChar = new char();
+            else
+                textBoxRAZRPassword.PasswordChar = '*';
+        }
+
+        private void buttonRAZR_Click(object sender, EventArgs e)
+        {
+            Clipboard.SetText(textBoxRAZR.Text);
+        }
+
+        private void buttonRAZRRassword_Click(object sender, EventArgs e)
+        {
+            Clipboard.SetText(textBoxRAZRPassword.Text);
         }
 
         ////////////////////////////////Покрасить вкладки TabControl////////////////////////////////
