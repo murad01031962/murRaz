@@ -7,7 +7,7 @@ namespace LogSeriallog;
 
 public class LoggerSlog
 {
-    private ILoggerFactory? _loggerFactory = null; //Для логирования
+    private ILoggerFactory? _loggerFactory = null; //Для логирования---
     public Microsoft.Extensions.Logging.ILogger Create()
     {
         Microsoft.Extensions.Logging.ILogger _logger;
