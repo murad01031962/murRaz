@@ -12,7 +12,7 @@ namespace WWW_home
 {
     public partial class MF : Form
     {
-        static public string Ver = "[2026.12.04]"; //Номер версии
+        static public string Ver = "[2026.12.06]"; //Номер версии
         ////////////////////////////////Покрасить вкладки TabControl////////////////////////////////
         private readonly Dictionary<TabPage, Color> TabColors = new Dictionary<TabPage, Color>();
 
