@@ -67,7 +67,7 @@ namespace WWW_home
             linkLabel_Exam_MISIS.Links[0].Description = "Интернет";
             this.toolTip1.SetToolTip(this.linkLabel_Exam_MISIS, linkLabel_Exam_MISIS.Links[0].LinkData.ToString());
 
-            linkLabelYandexMail.Links[0].LinkData = "https://passport.yandex.ru/auth/welcome?from=mail&origin=hostroot_homer_auth_L_ru&retpath=https%3A%2F%2Fmail.yandex.ru%2F%3Futm_source%3Dmain_stripe_big&backpath=https%3A%2F%2Fmail.yandex.ru%3Fnoretpath%3D1/";
+            linkLabelYandexMail.Links[0].LinkData = "https://mail.yandex.ru";
             linkLabelYandexMail.Links[0].Description = "Интернет";
             this.toolTip1.SetToolTip(this.linkLabelYandexMail, linkLabelYandexMail.Links[0].LinkData.ToString());
 

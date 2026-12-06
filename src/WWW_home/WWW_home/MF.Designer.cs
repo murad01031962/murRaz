@@ -334,6 +334,26 @@
             this.panel66 = new System.Windows.Forms.Panel();
             this.linkLabelGmailTelefon = new System.Windows.Forms.LinkLabel();
             this.panel67 = new System.Windows.Forms.Panel();
+            this.RAZR_home = new System.Windows.Forms.TabPage();
+            this.groupBox35 = new System.Windows.Forms.GroupBox();
+            this.panel114 = new System.Windows.Forms.Panel();
+            this.groupBox36 = new System.Windows.Forms.GroupBox();
+            this.panel115 = new System.Windows.Forms.Panel();
+            this.buttonRAZR = new System.Windows.Forms.Button();
+            this.panel116 = new System.Windows.Forms.Panel();
+            this.buttonRAZRRassword = new System.Windows.Forms.Button();
+            this.checkBoxRAZR = new System.Windows.Forms.CheckBox();
+            this.textBoxRAZRPassword = new System.Windows.Forms.TextBox();
+            this.label34 = new System.Windows.Forms.Label();
+            this.textBoxRAZR = new System.Windows.Forms.TextBox();
+            this.label35 = new System.Windows.Forms.Label();
+            this.panel117 = new System.Windows.Forms.Panel();
+            this.panel118 = new System.Windows.Forms.Panel();
+            this.textBox8 = new System.Windows.Forms.TextBox();
+            this.linkLabel11 = new System.Windows.Forms.LinkLabel();
+            this.panel119 = new System.Windows.Forms.Panel();
+            this.linkLabelRAZR = new System.Windows.Forms.LinkLabel();
+            this.panel120 = new System.Windows.Forms.Panel();
             this.tabPage16 = new System.Windows.Forms.TabPage();
             this.groupBox27 = new System.Windows.Forms.GroupBox();
             this.panel85 = new System.Windows.Forms.Panel();
@@ -376,26 +396,6 @@
             this.SOFTWELLRepositoryOld = new System.Windows.Forms.LinkLabel();
             this.panel83 = new System.Windows.Forms.Panel();
             this.SoftWellZADAHI = new System.Windows.Forms.LinkLabel();
-            this.RAZR_home = new System.Windows.Forms.TabPage();
-            this.groupBox35 = new System.Windows.Forms.GroupBox();
-            this.panel114 = new System.Windows.Forms.Panel();
-            this.groupBox36 = new System.Windows.Forms.GroupBox();
-            this.panel115 = new System.Windows.Forms.Panel();
-            this.buttonRAZR = new System.Windows.Forms.Button();
-            this.panel116 = new System.Windows.Forms.Panel();
-            this.buttonRAZRRassword = new System.Windows.Forms.Button();
-            this.checkBoxRAZR = new System.Windows.Forms.CheckBox();
-            this.textBoxRAZRPassword = new System.Windows.Forms.TextBox();
-            this.label34 = new System.Windows.Forms.Label();
-            this.textBoxRAZR = new System.Windows.Forms.TextBox();
-            this.label35 = new System.Windows.Forms.Label();
-            this.panel117 = new System.Windows.Forms.Panel();
-            this.panel118 = new System.Windows.Forms.Panel();
-            this.panel119 = new System.Windows.Forms.Panel();
-            this.linkLabelRAZR = new System.Windows.Forms.LinkLabel();
-            this.panel120 = new System.Windows.Forms.Panel();
-            this.linkLabel11 = new System.Windows.Forms.LinkLabel();
-            this.textBox8 = new System.Windows.Forms.TextBox();
             this.menuStrip1.SuspendLayout();
             this.statusStrip1.SuspendLayout();
             this.tabControl1.SuspendLayout();
@@ -504,6 +504,14 @@
             this.panel63.SuspendLayout();
             this.panel65.SuspendLayout();
             this.groupBox22.SuspendLayout();
+            this.RAZR_home.SuspendLayout();
+            this.groupBox35.SuspendLayout();
+            this.panel114.SuspendLayout();
+            this.groupBox36.SuspendLayout();
+            this.panel115.SuspendLayout();
+            this.panel116.SuspendLayout();
+            this.panel117.SuspendLayout();
+            this.panel118.SuspendLayout();
             this.tabPage16.SuspendLayout();
             this.groupBox27.SuspendLayout();
             this.panel85.SuspendLayout();
@@ -517,14 +525,6 @@
             this.panel78.SuspendLayout();
             this.panel79.SuspendLayout();
             this.panel80.SuspendLayout();
-            this.RAZR_home.SuspendLayout();
-            this.groupBox35.SuspendLayout();
-            this.panel114.SuspendLayout();
-            this.groupBox36.SuspendLayout();
-            this.panel115.SuspendLayout();
-            this.panel116.SuspendLayout();
-            this.panel117.SuspendLayout();
-            this.panel118.SuspendLayout();
             this.SuspendLayout();
             // 
             // menuStrip1
@@ -4238,6 +4238,247 @@
             this.panel67.Size = new System.Drawing.Size(996, 22);
             this.panel67.TabIndex = 5;
             // 
+            // RAZR_home
+            // 
+            this.RAZR_home.Controls.Add(this.groupBox35);
+            this.RAZR_home.Location = new System.Drawing.Point(4, 26);
+            this.RAZR_home.Name = "RAZR_home";
+            this.RAZR_home.Size = new System.Drawing.Size(1022, 410);
+            this.RAZR_home.TabIndex = 5;
+            this.RAZR_home.Text = "RAZR-home";
+            this.RAZR_home.UseVisualStyleBackColor = true;
+            // 
+            // groupBox35
+            // 
+            this.groupBox35.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(255)))), ((int)(((byte)(192)))));
+            this.groupBox35.Controls.Add(this.panel114);
+            this.groupBox35.Dock = System.Windows.Forms.DockStyle.Top;
+            this.groupBox35.ForeColor = System.Drawing.Color.Blue;
+            this.groupBox35.Location = new System.Drawing.Point(0, 0);
+            this.groupBox35.Name = "groupBox35";
+            this.groupBox35.Size = new System.Drawing.Size(1022, 186);
+            this.groupBox35.TabIndex = 6;
+            this.groupBox35.TabStop = false;
+            this.groupBox35.Text = "Проекты [GitHUB] для домашней разработки";
+            // 
+            // panel114
+            // 
+            this.panel114.Controls.Add(this.groupBox36);
+            this.panel114.Controls.Add(this.panel117);
+            this.panel114.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.panel114.Location = new System.Drawing.Point(3, 19);
+            this.panel114.Name = "panel114";
+            this.panel114.Size = new System.Drawing.Size(1016, 164);
+            this.panel114.TabIndex = 3;
+            // 
+            // groupBox36
+            // 
+            this.groupBox36.Controls.Add(this.panel115);
+            this.groupBox36.Controls.Add(this.panel116);
+            this.groupBox36.Controls.Add(this.checkBoxRAZR);
+            this.groupBox36.Controls.Add(this.textBoxRAZRPassword);
+            this.groupBox36.Controls.Add(this.label34);
+            this.groupBox36.Controls.Add(this.textBoxRAZR);
+            this.groupBox36.Controls.Add(this.label35);
+            this.groupBox36.Dock = System.Windows.Forms.DockStyle.Right;
+            this.groupBox36.Location = new System.Drawing.Point(599, 0);
+            this.groupBox36.Margin = new System.Windows.Forms.Padding(2);
+            this.groupBox36.Name = "groupBox36";
+            this.groupBox36.Padding = new System.Windows.Forms.Padding(2);
+            this.groupBox36.Size = new System.Drawing.Size(417, 164);
+            this.groupBox36.TabIndex = 1;
+            this.groupBox36.TabStop = false;
+            this.groupBox36.Text = "Логин, пароль";
+            // 
+            // panel115
+            // 
+            this.panel115.Controls.Add(this.buttonRAZR);
+            this.panel115.Location = new System.Drawing.Point(179, 54);
+            this.panel115.Margin = new System.Windows.Forms.Padding(2);
+            this.panel115.Name = "panel115";
+            this.panel115.Size = new System.Drawing.Size(234, 30);
+            this.panel115.TabIndex = 10;
+            // 
+            // buttonRAZR
+            // 
+            this.buttonRAZR.AutoSize = true;
+            this.buttonRAZR.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.buttonRAZR.Image = global::WWW_home.Properties.Resources.Copy;
+            this.buttonRAZR.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.buttonRAZR.Location = new System.Drawing.Point(0, 0);
+            this.buttonRAZR.Margin = new System.Windows.Forms.Padding(2);
+            this.buttonRAZR.Name = "buttonRAZR";
+            this.buttonRAZR.Size = new System.Drawing.Size(234, 30);
+            this.buttonRAZR.TabIndex = 6;
+            this.buttonRAZR.Text = "Копировать логин в буфер";
+            this.buttonRAZR.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.buttonRAZR.UseVisualStyleBackColor = true;
+            this.buttonRAZR.Click += new System.EventHandler(this.buttonRAZR_Click);
+            // 
+            // panel116
+            // 
+            this.panel116.Controls.Add(this.buttonRAZRRassword);
+            this.panel116.Location = new System.Drawing.Point(169, 121);
+            this.panel116.Margin = new System.Windows.Forms.Padding(2);
+            this.panel116.Name = "panel116";
+            this.panel116.Size = new System.Drawing.Size(244, 30);
+            this.panel116.TabIndex = 9;
+            // 
+            // buttonRAZRRassword
+            // 
+            this.buttonRAZRRassword.AutoSize = true;
+            this.buttonRAZRRassword.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.buttonRAZRRassword.Image = global::WWW_home.Properties.Resources.Copy;
+            this.buttonRAZRRassword.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.buttonRAZRRassword.Location = new System.Drawing.Point(0, 0);
+            this.buttonRAZRRassword.Margin = new System.Windows.Forms.Padding(2);
+            this.buttonRAZRRassword.Name = "buttonRAZRRassword";
+            this.buttonRAZRRassword.Size = new System.Drawing.Size(244, 30);
+            this.buttonRAZRRassword.TabIndex = 5;
+            this.buttonRAZRRassword.Text = "Копировать пароль в буфер\r\n";
+            this.buttonRAZRRassword.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.buttonRAZRRassword.UseVisualStyleBackColor = true;
+            this.buttonRAZRRassword.Click += new System.EventHandler(this.buttonRAZRRassword_Click);
+            // 
+            // checkBoxRAZR
+            // 
+            this.checkBoxRAZR.AutoSize = true;
+            this.checkBoxRAZR.Location = new System.Drawing.Point(266, 88);
+            this.checkBoxRAZR.Margin = new System.Windows.Forms.Padding(2);
+            this.checkBoxRAZR.Name = "checkBoxRAZR";
+            this.checkBoxRAZR.Size = new System.Drawing.Size(153, 21);
+            this.checkBoxRAZR.TabIndex = 4;
+            this.checkBoxRAZR.Text = "показать пароль";
+            this.checkBoxRAZR.UseVisualStyleBackColor = true;
+            this.checkBoxRAZR.CheckedChanged += new System.EventHandler(this.checkBoxRAZR_CheckedChanged);
+            // 
+            // textBoxRAZRPassword
+            // 
+            this.textBoxRAZRPassword.BackColor = System.Drawing.Color.White;
+            this.textBoxRAZRPassword.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.textBoxRAZRPassword.Location = new System.Drawing.Point(88, 89);
+            this.textBoxRAZRPassword.Margin = new System.Windows.Forms.Padding(2);
+            this.textBoxRAZRPassword.Name = "textBoxRAZRPassword";
+            this.textBoxRAZRPassword.PasswordChar = '*';
+            this.textBoxRAZRPassword.ReadOnly = true;
+            this.textBoxRAZRPassword.Size = new System.Drawing.Size(173, 23);
+            this.textBoxRAZRPassword.TabIndex = 3;
+            this.textBoxRAZRPassword.Text = "_murad37";
+            // 
+            // label34
+            // 
+            this.label34.AutoSize = true;
+            this.label34.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.label34.Location = new System.Drawing.Point(4, 91);
+            this.label34.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.label34.Name = "label34";
+            this.label34.Size = new System.Drawing.Size(68, 17);
+            this.label34.TabIndex = 2;
+            this.label34.Text = "Пароль:";
+            // 
+            // textBoxRAZR
+            // 
+            this.textBoxRAZR.BackColor = System.Drawing.Color.White;
+            this.textBoxRAZR.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.textBoxRAZR.Location = new System.Drawing.Point(84, 24);
+            this.textBoxRAZR.Margin = new System.Windows.Forms.Padding(2);
+            this.textBoxRAZR.Name = "textBoxRAZR";
+            this.textBoxRAZR.ReadOnly = true;
+            this.textBoxRAZR.Size = new System.Drawing.Size(324, 23);
+            this.textBoxRAZR.TabIndex = 1;
+            this.textBoxRAZR.Text = "murad01031962@gmail.com";
+            // 
+            // label35
+            // 
+            this.label35.AutoSize = true;
+            this.label35.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.label35.Location = new System.Drawing.Point(4, 26);
+            this.label35.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.label35.Name = "label35";
+            this.label35.Size = new System.Drawing.Size(57, 17);
+            this.label35.TabIndex = 0;
+            this.label35.Text = "Логин:";
+            // 
+            // panel117
+            // 
+            this.panel117.Controls.Add(this.panel118);
+            this.panel117.Controls.Add(this.panel119);
+            this.panel117.Controls.Add(this.linkLabelRAZR);
+            this.panel117.Controls.Add(this.panel120);
+            this.panel117.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.panel117.Location = new System.Drawing.Point(0, 0);
+            this.panel117.Name = "panel117";
+            this.panel117.Size = new System.Drawing.Size(1016, 164);
+            this.panel117.TabIndex = 2;
+            // 
+            // panel118
+            // 
+            this.panel118.Controls.Add(this.textBox8);
+            this.panel118.Controls.Add(this.linkLabel11);
+            this.panel118.Dock = System.Windows.Forms.DockStyle.Top;
+            this.panel118.Location = new System.Drawing.Point(0, 64);
+            this.panel118.Name = "panel118";
+            this.panel118.Size = new System.Drawing.Size(1016, 22);
+            this.panel118.TabIndex = 0;
+            // 
+            // textBox8
+            // 
+            this.textBox8.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(224)))), ((int)(((byte)(192)))));
+            this.textBox8.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.textBox8.Location = new System.Drawing.Point(394, 0);
+            this.textBox8.Margin = new System.Windows.Forms.Padding(2);
+            this.textBox8.Name = "textBox8";
+            this.textBox8.ReadOnly = true;
+            this.textBox8.Size = new System.Drawing.Size(201, 23);
+            this.textBox8.TabIndex = 11;
+            this.textBox8.Tag = "mur37";
+            this.textBox8.Text = "mur37";
+            // 
+            // linkLabel11
+            // 
+            this.linkLabel11.AutoEllipsis = true;
+            this.linkLabel11.Dock = System.Windows.Forms.DockStyle.Top;
+            this.linkLabel11.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.linkLabel11.ForeColor = System.Drawing.Color.Red;
+            this.linkLabel11.LinkColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
+            this.linkLabel11.Location = new System.Drawing.Point(0, 0);
+            this.linkLabel11.Name = "linkLabel11";
+            this.linkLabel11.Size = new System.Drawing.Size(1016, 23);
+            this.linkLabel11.TabIndex = 10;
+            this.linkLabel11.TabStop = true;
+            this.linkLabel11.Text = "Пароль для ПК";
+            // 
+            // panel119
+            // 
+            this.panel119.Dock = System.Windows.Forms.DockStyle.Top;
+            this.panel119.Location = new System.Drawing.Point(0, 42);
+            this.panel119.Name = "panel119";
+            this.panel119.Size = new System.Drawing.Size(1016, 22);
+            this.panel119.TabIndex = 5;
+            // 
+            // linkLabelRAZR
+            // 
+            this.linkLabelRAZR.AutoEllipsis = true;
+            this.linkLabelRAZR.Dock = System.Windows.Forms.DockStyle.Top;
+            this.linkLabelRAZR.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.linkLabelRAZR.LinkColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(0)))), ((int)(((byte)(192)))));
+            this.linkLabelRAZR.Location = new System.Drawing.Point(0, 22);
+            this.linkLabelRAZR.Name = "linkLabelRAZR";
+            this.linkLabelRAZR.Size = new System.Drawing.Size(1016, 20);
+            this.linkLabelRAZR.TabIndex = 4;
+            this.linkLabelRAZR.TabStop = true;
+            this.linkLabelRAZR.Text = "Репозитарий проектов [GitHUB] для RAZR-home";
+            this.linkLabelRAZR.LinkClicked += new System.Windows.Forms.LinkLabelLinkClickedEventHandler(this.LinkLabel_LinkClicked);
+            this.linkLabelRAZR.MouseHover += new System.EventHandler(this.LinkLabel_MouseHover);
+            // 
+            // panel120
+            // 
+            this.panel120.Dock = System.Windows.Forms.DockStyle.Top;
+            this.panel120.Location = new System.Drawing.Point(0, 0);
+            this.panel120.Name = "panel120";
+            this.panel120.Size = new System.Drawing.Size(1016, 22);
+            this.panel120.TabIndex = 6;
+            // 
             // tabPage16
             // 
             this.tabPage16.BackColor = System.Drawing.SystemColors.Control;
@@ -4762,247 +5003,6 @@
             this.SoftWellZADAHI.LinkClicked += new System.Windows.Forms.LinkLabelLinkClickedEventHandler(this.LinkLabel_LinkClicked);
             this.SoftWellZADAHI.MouseHover += new System.EventHandler(this.LinkLabel_MouseHover);
             // 
-            // RAZR_home
-            // 
-            this.RAZR_home.Controls.Add(this.groupBox35);
-            this.RAZR_home.Location = new System.Drawing.Point(4, 26);
-            this.RAZR_home.Name = "RAZR_home";
-            this.RAZR_home.Size = new System.Drawing.Size(1022, 410);
-            this.RAZR_home.TabIndex = 5;
-            this.RAZR_home.Text = "RAZR-home";
-            this.RAZR_home.UseVisualStyleBackColor = true;
-            // 
-            // groupBox35
-            // 
-            this.groupBox35.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(255)))), ((int)(((byte)(192)))));
-            this.groupBox35.Controls.Add(this.panel114);
-            this.groupBox35.Dock = System.Windows.Forms.DockStyle.Top;
-            this.groupBox35.ForeColor = System.Drawing.Color.Blue;
-            this.groupBox35.Location = new System.Drawing.Point(0, 0);
-            this.groupBox35.Name = "groupBox35";
-            this.groupBox35.Size = new System.Drawing.Size(1022, 186);
-            this.groupBox35.TabIndex = 6;
-            this.groupBox35.TabStop = false;
-            this.groupBox35.Text = "Проекты [GitHUB] для домашней разработки";
-            // 
-            // panel114
-            // 
-            this.panel114.Controls.Add(this.groupBox36);
-            this.panel114.Controls.Add(this.panel117);
-            this.panel114.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.panel114.Location = new System.Drawing.Point(3, 19);
-            this.panel114.Name = "panel114";
-            this.panel114.Size = new System.Drawing.Size(1016, 164);
-            this.panel114.TabIndex = 3;
-            // 
-            // groupBox36
-            // 
-            this.groupBox36.Controls.Add(this.panel115);
-            this.groupBox36.Controls.Add(this.panel116);
-            this.groupBox36.Controls.Add(this.checkBoxRAZR);
-            this.groupBox36.Controls.Add(this.textBoxRAZRPassword);
-            this.groupBox36.Controls.Add(this.label34);
-            this.groupBox36.Controls.Add(this.textBoxRAZR);
-            this.groupBox36.Controls.Add(this.label35);
-            this.groupBox36.Dock = System.Windows.Forms.DockStyle.Right;
-            this.groupBox36.Location = new System.Drawing.Point(599, 0);
-            this.groupBox36.Margin = new System.Windows.Forms.Padding(2);
-            this.groupBox36.Name = "groupBox36";
-            this.groupBox36.Padding = new System.Windows.Forms.Padding(2);
-            this.groupBox36.Size = new System.Drawing.Size(417, 164);
-            this.groupBox36.TabIndex = 1;
-            this.groupBox36.TabStop = false;
-            this.groupBox36.Text = "Логин, пароль";
-            // 
-            // panel115
-            // 
-            this.panel115.Controls.Add(this.buttonRAZR);
-            this.panel115.Location = new System.Drawing.Point(179, 54);
-            this.panel115.Margin = new System.Windows.Forms.Padding(2);
-            this.panel115.Name = "panel115";
-            this.panel115.Size = new System.Drawing.Size(234, 30);
-            this.panel115.TabIndex = 10;
-            // 
-            // buttonRAZR
-            // 
-            this.buttonRAZR.AutoSize = true;
-            this.buttonRAZR.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.buttonRAZR.Image = global::WWW_home.Properties.Resources.Copy;
-            this.buttonRAZR.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.buttonRAZR.Location = new System.Drawing.Point(0, 0);
-            this.buttonRAZR.Margin = new System.Windows.Forms.Padding(2);
-            this.buttonRAZR.Name = "buttonRAZR";
-            this.buttonRAZR.Size = new System.Drawing.Size(234, 30);
-            this.buttonRAZR.TabIndex = 6;
-            this.buttonRAZR.Text = "Копировать логин в буфер";
-            this.buttonRAZR.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.buttonRAZR.UseVisualStyleBackColor = true;
-            this.buttonRAZR.Click += new System.EventHandler(this.buttonRAZR_Click);
-            // 
-            // panel116
-            // 
-            this.panel116.Controls.Add(this.buttonRAZRRassword);
-            this.panel116.Location = new System.Drawing.Point(169, 121);
-            this.panel116.Margin = new System.Windows.Forms.Padding(2);
-            this.panel116.Name = "panel116";
-            this.panel116.Size = new System.Drawing.Size(244, 30);
-            this.panel116.TabIndex = 9;
-            // 
-            // buttonRAZRRassword
-            // 
-            this.buttonRAZRRassword.AutoSize = true;
-            this.buttonRAZRRassword.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.buttonRAZRRassword.Image = global::WWW_home.Properties.Resources.Copy;
-            this.buttonRAZRRassword.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.buttonRAZRRassword.Location = new System.Drawing.Point(0, 0);
-            this.buttonRAZRRassword.Margin = new System.Windows.Forms.Padding(2);
-            this.buttonRAZRRassword.Name = "buttonRAZRRassword";
-            this.buttonRAZRRassword.Size = new System.Drawing.Size(244, 30);
-            this.buttonRAZRRassword.TabIndex = 5;
-            this.buttonRAZRRassword.Text = "Копировать пароль в буфер\r\n";
-            this.buttonRAZRRassword.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.buttonRAZRRassword.UseVisualStyleBackColor = true;
-            this.buttonRAZRRassword.Click += new System.EventHandler(this.buttonRAZRRassword_Click);
-            // 
-            // checkBoxRAZR
-            // 
-            this.checkBoxRAZR.AutoSize = true;
-            this.checkBoxRAZR.Location = new System.Drawing.Point(266, 88);
-            this.checkBoxRAZR.Margin = new System.Windows.Forms.Padding(2);
-            this.checkBoxRAZR.Name = "checkBoxRAZR";
-            this.checkBoxRAZR.Size = new System.Drawing.Size(153, 21);
-            this.checkBoxRAZR.TabIndex = 4;
-            this.checkBoxRAZR.Text = "показать пароль";
-            this.checkBoxRAZR.UseVisualStyleBackColor = true;
-            this.checkBoxRAZR.CheckedChanged += new System.EventHandler(this.checkBoxRAZR_CheckedChanged);
-            // 
-            // textBoxRAZRPassword
-            // 
-            this.textBoxRAZRPassword.BackColor = System.Drawing.Color.White;
-            this.textBoxRAZRPassword.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.textBoxRAZRPassword.Location = new System.Drawing.Point(88, 89);
-            this.textBoxRAZRPassword.Margin = new System.Windows.Forms.Padding(2);
-            this.textBoxRAZRPassword.Name = "textBoxRAZRPassword";
-            this.textBoxRAZRPassword.PasswordChar = '*';
-            this.textBoxRAZRPassword.ReadOnly = true;
-            this.textBoxRAZRPassword.Size = new System.Drawing.Size(173, 23);
-            this.textBoxRAZRPassword.TabIndex = 3;
-            this.textBoxRAZRPassword.Text = "_murad37";
-            // 
-            // label34
-            // 
-            this.label34.AutoSize = true;
-            this.label34.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.label34.Location = new System.Drawing.Point(4, 91);
-            this.label34.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
-            this.label34.Name = "label34";
-            this.label34.Size = new System.Drawing.Size(68, 17);
-            this.label34.TabIndex = 2;
-            this.label34.Text = "Пароль:";
-            // 
-            // textBoxRAZR
-            // 
-            this.textBoxRAZR.BackColor = System.Drawing.Color.White;
-            this.textBoxRAZR.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.textBoxRAZR.Location = new System.Drawing.Point(84, 24);
-            this.textBoxRAZR.Margin = new System.Windows.Forms.Padding(2);
-            this.textBoxRAZR.Name = "textBoxRAZR";
-            this.textBoxRAZR.ReadOnly = true;
-            this.textBoxRAZR.Size = new System.Drawing.Size(324, 23);
-            this.textBoxRAZR.TabIndex = 1;
-            this.textBoxRAZR.Text = "murad01031962@gmail.com";
-            // 
-            // label35
-            // 
-            this.label35.AutoSize = true;
-            this.label35.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.label35.Location = new System.Drawing.Point(4, 26);
-            this.label35.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
-            this.label35.Name = "label35";
-            this.label35.Size = new System.Drawing.Size(57, 17);
-            this.label35.TabIndex = 0;
-            this.label35.Text = "Логин:";
-            // 
-            // panel117
-            // 
-            this.panel117.Controls.Add(this.panel118);
-            this.panel117.Controls.Add(this.panel119);
-            this.panel117.Controls.Add(this.linkLabelRAZR);
-            this.panel117.Controls.Add(this.panel120);
-            this.panel117.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.panel117.Location = new System.Drawing.Point(0, 0);
-            this.panel117.Name = "panel117";
-            this.panel117.Size = new System.Drawing.Size(1016, 164);
-            this.panel117.TabIndex = 2;
-            // 
-            // panel118
-            // 
-            this.panel118.Controls.Add(this.textBox8);
-            this.panel118.Controls.Add(this.linkLabel11);
-            this.panel118.Dock = System.Windows.Forms.DockStyle.Top;
-            this.panel118.Location = new System.Drawing.Point(0, 64);
-            this.panel118.Name = "panel118";
-            this.panel118.Size = new System.Drawing.Size(1016, 22);
-            this.panel118.TabIndex = 0;
-            // 
-            // panel119
-            // 
-            this.panel119.Dock = System.Windows.Forms.DockStyle.Top;
-            this.panel119.Location = new System.Drawing.Point(0, 42);
-            this.panel119.Name = "panel119";
-            this.panel119.Size = new System.Drawing.Size(1016, 22);
-            this.panel119.TabIndex = 5;
-            // 
-            // linkLabelRAZR
-            // 
-            this.linkLabelRAZR.AutoEllipsis = true;
-            this.linkLabelRAZR.Dock = System.Windows.Forms.DockStyle.Top;
-            this.linkLabelRAZR.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.linkLabelRAZR.LinkColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(0)))), ((int)(((byte)(192)))));
-            this.linkLabelRAZR.Location = new System.Drawing.Point(0, 22);
-            this.linkLabelRAZR.Name = "linkLabelRAZR";
-            this.linkLabelRAZR.Size = new System.Drawing.Size(1016, 20);
-            this.linkLabelRAZR.TabIndex = 4;
-            this.linkLabelRAZR.TabStop = true;
-            this.linkLabelRAZR.Text = "Репозитарий проектов [GitHUB] для RAZR-home";
-            this.linkLabelRAZR.LinkClicked += new System.Windows.Forms.LinkLabelLinkClickedEventHandler(this.LinkLabel_LinkClicked);
-            this.linkLabelRAZR.MouseHover += new System.EventHandler(this.LinkLabel_MouseHover);
-            // 
-            // panel120
-            // 
-            this.panel120.Dock = System.Windows.Forms.DockStyle.Top;
-            this.panel120.Location = new System.Drawing.Point(0, 0);
-            this.panel120.Name = "panel120";
-            this.panel120.Size = new System.Drawing.Size(1016, 22);
-            this.panel120.TabIndex = 6;
-            // 
-            // linkLabel11
-            // 
-            this.linkLabel11.AutoEllipsis = true;
-            this.linkLabel11.Dock = System.Windows.Forms.DockStyle.Top;
-            this.linkLabel11.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.linkLabel11.ForeColor = System.Drawing.Color.Red;
-            this.linkLabel11.LinkColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
-            this.linkLabel11.Location = new System.Drawing.Point(0, 0);
-            this.linkLabel11.Name = "linkLabel11";
-            this.linkLabel11.Size = new System.Drawing.Size(1016, 23);
-            this.linkLabel11.TabIndex = 10;
-            this.linkLabel11.TabStop = true;
-            this.linkLabel11.Text = "Пароль для ПК";
-            // 
-            // textBox8
-            // 
-            this.textBox8.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(224)))), ((int)(((byte)(192)))));
-            this.textBox8.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.textBox8.Location = new System.Drawing.Point(394, 0);
-            this.textBox8.Margin = new System.Windows.Forms.Padding(2);
-            this.textBox8.Name = "textBox8";
-            this.textBox8.ReadOnly = true;
-            this.textBox8.Size = new System.Drawing.Size(201, 23);
-            this.textBox8.TabIndex = 11;
-            this.textBox8.Tag = "mur37";
-            this.textBox8.Text = "mur37";
-            // 
             // MF
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -5176,6 +5176,18 @@
             this.panel65.ResumeLayout(false);
             this.groupBox22.ResumeLayout(false);
             this.groupBox22.PerformLayout();
+            this.RAZR_home.ResumeLayout(false);
+            this.groupBox35.ResumeLayout(false);
+            this.panel114.ResumeLayout(false);
+            this.groupBox36.ResumeLayout(false);
+            this.groupBox36.PerformLayout();
+            this.panel115.ResumeLayout(false);
+            this.panel115.PerformLayout();
+            this.panel116.ResumeLayout(false);
+            this.panel116.PerformLayout();
+            this.panel117.ResumeLayout(false);
+            this.panel118.ResumeLayout(false);
+            this.panel118.PerformLayout();
             this.tabPage16.ResumeLayout(false);
             this.groupBox27.ResumeLayout(false);
             this.panel85.ResumeLayout(false);
@@ -5195,18 +5207,6 @@
             this.panel79.ResumeLayout(false);
             this.panel79.PerformLayout();
             this.panel80.ResumeLayout(false);
-            this.RAZR_home.ResumeLayout(false);
-            this.groupBox35.ResumeLayout(false);
-            this.panel114.ResumeLayout(false);
-            this.groupBox36.ResumeLayout(false);
-            this.groupBox36.PerformLayout();
-            this.panel115.ResumeLayout(false);
-            this.panel115.PerformLayout();
-            this.panel116.ResumeLayout(false);
-            this.panel116.PerformLayout();
-            this.panel117.ResumeLayout(false);
-            this.panel118.ResumeLayout(false);
-            this.panel118.PerformLayout();
             this.ResumeLayout(false);
             this.PerformLayout();
 
